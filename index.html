@@ -256,6 +256,37 @@ flex-direction:column;
 gap:15px;
 }
 
+}.menu-btn{
+    display:none;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:70px;
+        right:15px;
+        width:220px;
+        background:#1e293b;
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+        border-radius:10px;
+        display:none;
+        text-align:center;
+        box-shadow:0 10px 20px rgba(0,0,0,.3);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
 }
 
 </style>
@@ -684,6 +715,13 @@ p>🎮 Tic-Tac-Toe Game</p>
 <footer>
 © 2026 Lavkush Gurjar | Professional Portfolio
 </footer>
+<script>
 
+function toggleMenu(){
+    document.getElementById("navLinks")
+    .classList.toggle("active");
+}
+
+</script>
 </body>
 </html>
