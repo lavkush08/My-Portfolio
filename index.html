@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Student Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:100px 8%;
+}
+
+.hero-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:50px;
+width:100%;
+}
+
+.hero-text h1{
+font-size:4rem;
+margin-bottom:10px;
+}
+
+.hero-text span{
+color:#38bdf8;
+}
+
+.hero-text h2{
+font-weight:400;
+margin-bottom:20px;
+color:#cbd5e1;
+}
+
+.hero-text p{
+color:#94a3b8;
+max-width:600px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin-right:15px;
+background:linear-gradient(45deg,#2563eb,#7c3aed);
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.hero-img img{
+width:320px;
+height:320px;
+border-radius:50%;
+border:6px solid #38bdf8;
+object-fit:cover;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:3rem;
+color:#38bdf8;
+}
+
+.skills-container{
+max-width:900px;
+margin:auto;
+}
+
+.skill-box{
+margin-bottom:25px;
+}
+
+.skill-info{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+}
+
+.progress-bar{
+height:12px;
+background:#1e293b;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress{
+height:100%;
+background:linear-gradient(90deg,#38bdf8,#2563eb);
+}
+
+.html{width:95%;}
+.css{width:90%;}
+.js{width:85%;}
+.react{width:80%;}
+.python{width:88%;}
+.github{width:85%;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+color:#38bdf8;
+text-decoration:none;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+color:#94a3b8;
+}
+
+@media(max-width:900px){
+
+.hero-content{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:2.8rem;
+}
+
+.hero-img img{
+width:250px;
+height:250px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Portfolio</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-text">
+<h1>Hi, I'm <span>Lavkush Gurjar</span></h1>
+<h2>Computer Science Student & Web Developer</h2>
+
+<p>
+Passionate about creating modern websites and solving real-world problems through technology. Currently pursuing B.Tech and continuously learning new skills.
+</p>
+
+<a href="#" class="btn">Download CV</a>
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+<div class="hero-img">
+<img src="Lavkush Gurjar.jpeg" alt="Profile Image">
+</div>
+
+</div>
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card about">
+<p>
+I am a motivated Computer Science student interested in Web Development, Software Engineering, Artificial Intelligence, and Problem Solving. I enjoy building projects that help people and improve my development skills.
+</p>
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Achievements</h2>
+
+<div class="stats">
+
+<div class="card stat">
+<h2>5+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="card stat">
+<h2>200+</h2>
+<p>Problems Solved</p>
+</div>
+
+<div class="card stat">
+<h2>5+</h2>
+<p>Certificates</p>
+</div>
+
+<div class="card stat">
+<h2>2+</h2>
+<p>Hackathons</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-box">
+<div class="skill-info">
+<span>HTML</span><span>95%</span>
+</div>
+<div class="progress-bar">
+<div class="progress html"></div>
+</div>
+</div>
+
+<div class="skill-box">
+<div class="skill-info">
+<span>CSS</span><span>90%</span>
+</div>
+<div class="progress-bar">
+<div class="progress css"></div>
+</div>
+</div>
+
+<div class="skill-box">
+<div class="skill-info">
+<span>JavaScript</span><span>85%</span>
+</div>
+<div class="progress-bar">
+<div class="progress js"></div>
+</div>
+</div>
+
+<div class="skill-box">
+<div class="skill-info">
+<span>C</span><span>100%</span>
+</div>
+<div class="progress-bar">
+<div class="progress C&C++"></div>
+</div>
+</div>
+
+<div class="skill-box">
+<div class="skill-info">
+<span>Python</span><span>88%</span>
+</div>
+<div class="progress-bar">
+<div class="progress python"></div>
+</div>
+</div>
+
+<div class="skill-box">
+<div class="skill-info">
+<span>Git & GitHub</span><span>85%</span>
+</div>
+<div class="progress-bar">
+<div class="progress github"></div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>B.Tech Computer Science</h3>
+<p>S R Institute of management and Technology</p>
+<p>2025 - 2029</p>
+<p>CGPA: 8.5</p>
+</div>
+
+<div class="card">
+<h3>Intermediate (12th)</h3>
+<p>S V Inter college</p>
+<p>Percentage: 82.2%</p>
+</div>
+
+</div>
+
+</section>
+<section id="projects">
+    <h2 class="title">🚀 My Projects</h2>
+
+
+
+<p>🧮 Calculator</p>
+<p>📚 Library Management System</p>
+<p>🍰 Bakery Hub</p>
+p>🎮 Tic-Tac-Toe Game</p>
+<p>🪪 ID Card Generator</p>
+
+<div class="grid">
+
+<style>
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(56,189,248,0.2);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.project-content p{
+    color:#cbd5e1;
+    margin-bottom:12px;
+    line-height:1.6;
+}
+
+.project-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 22px;
+    background:linear-gradient(45deg,#2563eb,#7c3aed);
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.project-btn:hover{
+    transform:translateY(-3px);
+}
+
+</style>
+
+<div class="projects-grid">
+
+    <!-- Bakery Hub -->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800">
+
+        <div class="project-content">
+            <h3>🍰 Bakery Hub</h3>
+
+            <p>
+                Bakery selling platform that helps bakery owners
+                showcase products, manage orders and connect
+                with customers online.
+            </p>
+
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+
+            <a href="https://delicate-cheesecake-6d690e.netlify.app"
+            target="_blank"
+            class="project-btn">
+            Live Demo
+            </a>
+        </div>
+    </div>
+
+    <!-- Library Management -->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800">
+
+        <div class="project-content">
+            <h3>📚 Library Management System</h3>
+
+            <p>
+                System for managing library books,
+                students, issue records and return records.
+            </p>
+
+            <p><strong>Tech:</strong> Python, MySQL</p>
+
+            <a href="https://peppy-druid-73273a.netlify.app"
+            target="_blank"
+            class="project-btn">
+            Live Demo
+            </a>
+        </div>
+    </div>
+
+    <!-- Tic Tac Toe -->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=800">
+
+        <div class="project-content">
+            <h3>🎮 Tic-Tac-Toe Game</h3>
+
+            <p>
+                Interactive game with winner detection,
+                restart option and responsive design.
+            </p>
+
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+
+            <a href="https://fanciful-mochi-3e29cf.netlify.app"
+            target="_blank"
+            class="project-btn">
+            Live Demo
+            </a>
+        </div>
+    </div>
+
+    <!-- ID Card Generator -->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1565688534245-05d6b5be184a?w=800">
+
+        <div class="project-content">
+            <h3>🪪 ID Card Generator</h3>
+
+            <p>
+                Professional ID card generator with
+                photo upload, profession selection,
+                mobile number and signature support.
+            </p>
+
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+
+            <a href="https://dapper-halva-ad9def.netlify.app"
+            target="_blank"
+            class="project-btn">
+            Live Demo
+            </a>
+        </div>
+    </div>
+
+    <!-- Calculator -->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=800">
+
+        <div class="project-content">
+            <h3>🧮 Calculator App</h3>
+
+            <p>
+                Modern calculator with arithmetic
+                operations and responsive interface.
+            </p>
+
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+
+            <a href="https://lucent-cupcake-cadda4.netlify.app"
+            target="_blank"
+            class="project-btn">
+            Live Demo
+            </a>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Certifications</h2>
+
+<div class="grid">
+
+<div class="card">
+🏅 Microsoft Azure Fundamentals
+</div>
+
+<div class="card">
+🏅 Python Programming
+</div>
+
+<div class="card">
+🏅 Web Development Bootcamp
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<p>📧 lavkushgurjar383@gmail.com</p>
+<p>📱 +91 8787206738</p>
+<p>📍 BKT,Lucknow,Uttar Pradesh, India</p>
+
+<div class="social">
+<a href="#">LinkedIn</a>
+<a href="#">GitHub</a>
+<a href="#">Facebook</a>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Lavkush Gurjar | Professional Portfolio
+</footer>
+
+</body>
+</html>
